@@ -1,0 +1,19 @@
+ProductID,ProductName,Category,ListPrice,UnitCost
+1,Basmati Rice 5kg,Grocery,620,520
+2,Wheat Flour 10kg,Grocery,480,415
+3,Sunflower Oil 1L,Grocery,165,146
+4,Toor Dal 1kg,Grocery,170,145
+5,Potato Chips,Snacks,50,33
+6,Biscuits Pack,Snacks,40,27
+7,Namkeen 400g,Snacks,110,72
+8,Chocolate Bar,Snacks,80,52
+9,Cold Drink 1L,Beverages,65,44
+10,Mango Juice 1L,Beverages,110,72
+11,Tea 500g,Beverages,260,195
+12,Coffee 200g,Beverages,340,250
+13,Shampoo 340ml,Personal Care,290,190
+14,Soap Pack of 4,Personal Care,160,108
+15,Toothpaste 200g,Personal Care,120,80
+16,Detergent 2kg,Household,310,235
+17,Dishwash Liquid,Household,140,95
+18,Floor Cleaner 1L,Household,190,125
